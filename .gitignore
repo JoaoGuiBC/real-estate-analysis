@@ -1,0 +1,22 @@
+# Dados / Data Lake
+datalake/**
+!datalake/**/.gitkeep
+*.jsonl
+*.csv
+*.parquet
+
+# Build tools e Scala (SBT / Scala CLI)
+target/
+project/target/
+.scala-build/
+*.class
+*.log
+
+# Caches do Metals e Bloop
+.metals/
+.bloop/
+.bsp/
+
+# IDEs
+.idea/
+/*.iml
